@@ -13,6 +13,15 @@ import usePartySocket from "partysocket/react";
 // The type of messages we'll be receiving from the server
 import type { OutgoingMessage } from "../shared";
 
+const quotes = [
+  "Technology should expand human agency.",
+  "Institutions should survive founders.",
+  "Governance is infrastructure.",
+  "Meaning matters.",
+  "The future requires stewardship.",
+  "Coordination without capture."
+];
+
 function App() {
 	// A reference to the canvas element where we'll render the globe
 	const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -94,45 +103,94 @@ function App() {
 		};
 	}, []);
 
+	// return (
+	// 	<div className="App">
+	// 		<h1>Adaptive Intelligence Circle</h1>
+
+	// 		<p>
+	// 		Human Agency · Governance · Public-Interest Infrastructure
+	// 		</p>
+	// 		{counter !== 0 ? (
+	// 			<p>
+	// 				<b>{counter}</b> {counter === 1 ? "person" : "people"} connected.
+	// 			</p>
+	// 		) : (
+	// 			<p>&nbsp;</p>
+	// 		)}
+
+	// 		{/* The canvas where we'll render the globe */}
+	// 		<canvas
+	// 			ref={canvasRef}
+	// 			style={{ width: 400, height: 400, maxWidth: "100%", aspectRatio: 1 }}
+	// 		/>
+
+	// 		{/* <QuoteRotator />
+
+	// 		<RepositoryOrbit />
+
+	// 		<GovernancePulse />
+
+	// 		<Timeline />
+
+	// 		<ContributorMap /> */}
+
+	// 		{/* Let's give some credit */}
+	// 		<p>
+	// 			Powered by <a href="https://cobe.vercel.app/">🌏 Cobe</a>,{" "}
+	// 			<a href="https://www.npmjs.com/package/phenomenon">Phenomenon</a> and{" "}
+	// 			<a href="https://npmjs.com/package/partyserver/">🎈 PartyServer</a>
+	// 		</p>
+	// 	</div>
 	return (
-		<div className="App">
-			<h1>Adaptive Intelligence Circle</h1>
+    <div className="App">
 
-			<p>
-			Human Agency · Governance · Public-Interest Infrastructure
-			</p>
-			{counter !== 0 ? (
-				<p>
-					<b>{counter}</b> {counter === 1 ? "person" : "people"} connected.
-				</p>
-			) : (
-				<p>&nbsp;</p>
-			)}
+      <h1>Adaptive Intelligence Circle</h1>
 
-			{/* The canvas where we'll render the globe */}
-			<canvas
-				ref={canvasRef}
-				style={{ width: 400, height: 400, maxWidth: "100%", aspectRatio: 1 }}
-			/>
+      <p>
+        Human Agency · Governance · Public-Interest Infrastructure
+      </p>
 
-			{/* <QuoteRotator />
+      <p
+        style={{
+          fontStyle: "italic",
+          color: "#ddd",
+          maxWidth: "600px",
+          margin: "0 auto 20px"
+        }}
+      >
+        {quotes[quoteIndex]}
+      </p>
 
-			<RepositoryOrbit />
+      <canvas
+        ref={canvasRef}
+        style={{
+          width: 400,
+          height: 400,
+          maxWidth: "100%",
+          aspectRatio: 1
+        }}
+      />
 
-			<GovernancePulse />
+      <div
+        style={{
+          display: "flex",
+          gap: "12px",
+          justifyContent: "center",
+          flexWrap: "wrap",
+          marginTop: "20px"
+        }}
+      >
+        <a href="WHITEPAPER_LINK">Whitepaper</a>
 
-			<Timeline />
+        <a href="THIRD_PATH_LINK">The Third Path</a>
 
-			<ContributorMap /> */}
+        <a href="https://github.com/AdaptiveIntelligenceCircle">
+          GitHub
+        </a>
+      </div>
 
-			{/* Let's give some credit */}
-			<p>
-				Powered by <a href="https://cobe.vercel.app/">🌏 Cobe</a>,{" "}
-				<a href="https://www.npmjs.com/package/phenomenon">Phenomenon</a> and{" "}
-				<a href="https://npmjs.com/package/partyserver/">🎈 PartyServer</a>
-			</p>
-		</div>
-	);
+    </div>
+  );
 }
 
 // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
