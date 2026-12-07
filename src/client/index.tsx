@@ -103,54 +103,14 @@ function App() {
 		};
 	}, []);
 
-	// return (
-	// 	<div className="App">
-	// 		<h1>Adaptive Intelligence Circle</h1>
-
-	// 		<p>
-	// 		Human Agency · Governance · Public-Interest Infrastructure
-	// 		</p>
-	// 		{counter !== 0 ? (
-	// 			<p>
-	// 				<b>{counter}</b> {counter === 1 ? "person" : "people"} connected.
-	// 			</p>
-	// 		) : (
-	// 			<p>&nbsp;</p>
-	// 		)}
-
-	// 		{/* The canvas where we'll render the globe */}
-	// 		<canvas
-	// 			ref={canvasRef}
-	// 			style={{ width: 400, height: 400, maxWidth: "100%", aspectRatio: 1 }}
-	// 		/>
-
-	// 		{/* <QuoteRotator />
-
-	// 		<RepositoryOrbit />
-
-	// 		<GovernancePulse />
-
-	// 		<Timeline />
-
-	// 		<ContributorMap /> */}
-
-	// 		{/* Let's give some credit */}
-	// 		<p>
-	// 			Powered by <a href="https://cobe.vercel.app/">🌏 Cobe</a>,{" "}
-	// 			<a href="https://www.npmjs.com/package/phenomenon">Phenomenon</a> and{" "}
-	// 			<a href="https://npmjs.com/package/partyserver/">🎈 PartyServer</a>
-	// 		</p>
-	// 	</div>
 	return (
-    <div className="App">
+		<div className="App">
+			<h1>Adaptive Intelligence Circle</h1>
 
-      <h1>Adaptive Intelligence Circle</h1>
-
-      <p>
-        Human Agency · Governance · Public-Interest Infrastructure
-      </p>
-
-      <p
+			<p>
+			Human Agency · Governance · Public-Interest Infrastructure
+			</p>
+			<p
         style={{
           fontStyle: "italic",
           color: "#ddd",
@@ -179,18 +139,47 @@ function App() {
           flexWrap: "wrap",
           marginTop: "20px"
         }}
-      >
-        <a href="WHITEPAPER_LINK">Whitepaper</a>
+      ></div>
+			{counter !== 0 ? (
+				<p>
+					<b>{counter}</b> {counter === 1 ? "person" : "people"} connected.
+				</p>
+			) : (
+				<p>&nbsp;</p>
+			)}
 
-        <a href="THIRD_PATH_LINK">The Third Path</a>
+			{/* The canvas where we'll render the globe */}
+			<canvas
+				ref={canvasRef}
+				style={{ width: 400, height: 400, maxWidth: "100%", aspectRatio: 1 }}
+			/>
+
+			{/* <QuoteRotator />
+
+			<RepositoryOrbit />
+
+			<GovernancePulse />
+
+			<Timeline />
+
+			<ContributorMap /> */}
+
+			{/* Let's give some credit */}
+			<p>
+				{/* Powered by <a href="https://cobe.vercel.app/">🌏 Cobe</a>,{" "}
+				<a href="https://www.npmjs.com/package/phenomenon">Phenomenon</a> and{" "}
+				<a href="https://npmjs.com/package/partyserver/">🎈 PartyServer</a> */}
+				<a href="https://zenodo.org/records/22851191">Whitepaper</a>
+
+        <a href="https://zenodo.org/records/24012751">The Third Path</a>
 
         <a href="https://github.com/AdaptiveIntelligenceCircle">
           GitHub
         </a>
-      </div>
-
-    </div>
-  );
+				Fiscal Hosted by <a href="https://discover.theiofoundation.org/"> The IO Foundation </a>, {""}
+			</p>
+		</div>
+	);
 }
 
 // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
