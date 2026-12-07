@@ -1,12 +1,55 @@
-# Multiplayer Globe App
+# Adaptive Intelligence Circle Foundation website template. 
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/multiplayer-globe-template)
 
-![Multiplayer Globe Template Preview](https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/43100bd9-8e11-4c20-cc00-3bec86253f00/public)
+![Template Preview](https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/43100bd9-8e11-4c20-cc00-3bec86253f00/public)
 
 <!-- dash-content-start -->
 
 Using the power of [Durable Objects](https://developers.cloudflare.com/durable-objects/), this example shows website visitor locations in real-time. Anyone around the world visiting the [demo website](https://multiplayer-globe-template.templates.workers.dev) will be displayed as a dot on the globe! This template is powered by [PartyKit](https://www.partykit.io/).
+
+## About
+
+Adaptive Intelligence Circle Website Template (AICWebsite-Template) serves as the experimental public-facing website for the Adaptive Intelligence Circle Foundation.
+
+The project is built on Cloudflare Workers and Durable Objects, extending the original real-time globe experience into a lightweight institutional website focused on:
+
+- Human Agency
+- Governance
+- Public-Interest Infrastructure
+- The Third Path
+- Institutional Resilience
+
+The globe remains the central visual element of the project, representing a distributed and cross-border network of ideas, contributors, and public-interest initiatives.
+
+This repository intentionally prioritizes simplicity, maintainability, and incremental development over feature complexity.
+
+## Current Status
+
+Experimental.
+
+Version 0.1 focuses on:
+
+- Public website deployment
+- Globe visualization
+- Foundation identity
+- Whitepaper access
+- The Third Path access
+- GitHub access
+
+Future iterations may introduce:
+
+- Institutional timeline
+- Repository constellation
+- Contributor network visualization
+- Governance observatory features
+
+All future development follows AIC principles:
+
+- Under-Claim
+- Non-Capture
+- Do No Harm
+- Stewardship
 
 ## How It Works
 
