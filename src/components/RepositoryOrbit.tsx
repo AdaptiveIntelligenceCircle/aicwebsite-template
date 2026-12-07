@@ -1,4 +1,4 @@
-import repositories from "../data/repositories.json";
+import repositories from "../../data/repositories.json";
 
 export default function RepositoryOrbit() {
   return (

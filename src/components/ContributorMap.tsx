@@ -1,4 +1,4 @@
-import contributors from "../data/contributors.json";
+import contributors from "../../data/contributors.json";
 
 export default function ContributorMap() {
   return (

@@ -1,4 +1,4 @@
-import milestones from "../data/milestones.json";
+import milestones from "../../data/milestones.json";
 
 export default function Timeline() {
   return (

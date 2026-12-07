@@ -5,6 +5,11 @@ import { createRoot } from "react-dom/client";
 import createGlobe from "cobe";
 import usePartySocket from "partysocket/react";
 
+import QuoteRotator from "../components/QuoteRotator";
+import RepositoryOrbit from "../components/RepositoryOrbit";
+import Timeline from "../components/Timeline";
+import ContributorMap from "../components/ContributorMap";
+import GovernancePulse from "../components/GovernancePulse";
 // The type of messages we'll be receiving from the server
 import type { OutgoingMessage } from "../shared";
 
@@ -26,7 +31,7 @@ function App() {
 			}
 		>
 	>(new Map());
-	// Connect to the PartyServer server
+	// Connect to the PartyServer server (stable)
 	const socket = usePartySocket({
 		room: "default",
 		party: "globe",
@@ -91,7 +96,11 @@ function App() {
 
 	return (
 		<div className="App">
-			<h1>Where's everyone at?</h1>
+			<h1>Adaptive Intelligence Circle</h1>
+
+			<p>
+			Human Agency · Governance · Public-Interest Infrastructure
+			</p>
 			{counter !== 0 ? (
 				<p>
 					<b>{counter}</b> {counter === 1 ? "person" : "people"} connected.
@@ -105,6 +114,16 @@ function App() {
 				ref={canvasRef}
 				style={{ width: 400, height: 400, maxWidth: "100%", aspectRatio: 1 }}
 			/>
+
+			<QuoteRotator />
+
+			<RepositoryOrbit />
+
+			<GovernancePulse />
+
+			<Timeline />
+
+			<ContributorMap />
 
 			{/* Let's give some credit */}
 			<p>
