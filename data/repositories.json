@@ -1,0 +1,42 @@
+[
+  {
+    "id": "aic-whitepaper",
+    "name": "Whitepaper",
+    "type": "Foundation Paper",
+    "status": "Active",
+    "url": "/whitepaper",
+    "description": "Core vision and institutional direction."
+  },
+  {
+    "id": "aic-third-path",
+    "name": "The Third Path",
+    "type": "Framework",
+    "status": "Active",
+    "url": "/third-path",
+    "description": "A governance framework between capture and isolation."
+  },
+  {
+    "id": "aic-ssi",
+    "name": "AIC-SSI",
+    "type": "Research",
+    "status": "Experimental",
+    "url": "https://github.com/AdaptiveIntelligenceCircle/AIC-SSI",
+    "description": "Identity, trust and human agency research."
+  },
+  {
+    "id": "aic-dpg",
+    "name": "AIC-DPG-Alignment",
+    "type": "Governance",
+    "status": "Developing",
+    "url": "https://github.com/AdaptiveIntelligenceCircle/AIC-DPG-Alignment",
+    "description": "Digital Public Goods alignment exploration."
+  },
+  {
+    "id": "aic-policy",
+    "name": "AIC-Tools-Policy",
+    "type": "Policy",
+    "status": "Active",
+    "url": "https://github.com/AdaptiveIntelligenceCircle/AIC-Tools-Policy",
+    "description": "Policy and governance tools."
+  }
+]

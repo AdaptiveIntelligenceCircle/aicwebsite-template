@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Human Agency",
+    "description": "Technology should expand human agency rather than replace it."
+  },
+  {
+    "name": "Under-Claim",
+    "description": "Claims should remain proportional to evidence."
+  },
+  {
+    "name": "Non-Capture",
+    "description": "Avoid concentration of control within a single actor."
+  },
+  {
+    "name": "Do No Harm",
+    "description": "Consider long-term societal and institutional impacts."
+  },
+  {
+    "name": "Stewardship",
+    "description": "Institutions should survive individual contributors."
+  },
+  {
+    "name": "The Third Path",
+    "description": "Between capture and isolation lies a path of coordination."
+  }
+]
