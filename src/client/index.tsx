@@ -140,9 +140,9 @@ function App() {
 				{/* Powered by <a href="https://cobe.vercel.app/">🌏 Cobe</a>,{" "}
 				<a href="https://www.npmjs.com/package/phenomenon">Phenomenon</a> and{" "}
 				<a href="https://npmjs.com/package/partyserver/">🎈 PartyServer</a> */}
-				Launched in <a href = "https://github.com/AdaptiveIntelligenceCircle"> GitHub</a> and {""}
-				Documentation #1 <a href = "https://zenodo.org/records/24012751"> The Third Path</a>, {""}
-				Documentation #2 <a href = "https://zenodo.org/records/22851191"> AIC-Whitepaper v-1.0</a>
+				Launched in <a href = "https://github.com/AdaptiveIntelligenceCircle"> GitHub</a> | {""}
+				Documentation #1 <a href = "https://zenodo.org/records/24012751"> The Third Path</a> | {""}
+				Documentation #2 <a href = "https://zenodo.org/records/22851191"> AIC-Whitepaper v-1.0</a> | {""}
 				Fiscal Hosted by <a href="https://discover.theiofoundation.org/"> The IO Foundation </a>
 			</p>
 		</div>
