@@ -13,14 +13,14 @@ import usePartySocket from "partysocket/react";
 // The type of messages we'll be receiving from the server
 import type { OutgoingMessage } from "../shared";
 
-const quotes = [
-  "Technology should expand human agency.",
-  "Institutions should survive founders.",
-  "Governance is infrastructure.",
-  "Meaning matters.",
-  "The future requires stewardship.",
-  "Coordination without capture."
-];
+// const quotes = [
+//   "Technology should expand human agency.",
+//   "Institutions should survive founders.",
+//   "Governance is infrastructure.",
+//   "Meaning matters.",
+//   "The future requires stewardship.",
+//   "Coordination without capture."
+// ];
 
 function App() {
 	// A reference to the canvas element where we'll render the globe
@@ -110,36 +110,7 @@ function App() {
 			<p>
 			Human Agency · Governance · Public-Interest Infrastructure
 			</p>
-			<p
-        style={{
-          fontStyle: "italic",
-          color: "#ddd",
-          maxWidth: "600px",
-          margin: "0 auto 20px"
-        }}
-      >
-        {quotes[quoteIndex]}
-      </p>
-
-      <canvas
-        ref={canvasRef}
-        style={{
-          width: 400,
-          height: 400,
-          maxWidth: "100%",
-          aspectRatio: 1
-        }}
-      />
-
-      <div
-        style={{
-          display: "flex",
-          gap: "12px",
-          justifyContent: "center",
-          flexWrap: "wrap",
-          marginTop: "20px"
-        }}
-      ></div>
+			
 			{counter !== 0 ? (
 				<p>
 					<b>{counter}</b> {counter === 1 ? "person" : "people"} connected.
@@ -169,14 +140,10 @@ function App() {
 				{/* Powered by <a href="https://cobe.vercel.app/">🌏 Cobe</a>,{" "}
 				<a href="https://www.npmjs.com/package/phenomenon">Phenomenon</a> and{" "}
 				<a href="https://npmjs.com/package/partyserver/">🎈 PartyServer</a> */}
-				<a href="https://zenodo.org/records/22851191">Whitepaper</a>
-
-        <a href="https://zenodo.org/records/24012751">The Third Path</a>
-
-        <a href="https://github.com/AdaptiveIntelligenceCircle">
-          GitHub
-        </a>
-				Fiscal Hosted by <a href="https://discover.theiofoundation.org/"> The IO Foundation </a>, {""}
+				Launched in <a href = "https://github.com/AdaptiveIntelligenceCircle"> GitHub</a> and {""}
+				Documentation #1 <a href = "https://zenodo.org/records/24012751"> The Third Path</a>, {""}
+				Documentation #2 <a href = "https://zenodo.org/records/22851191"> AIC-Whitepaper v-1.0</a>
+				Fiscal Hosted by <a href="https://discover.theiofoundation.org/"> The IO Foundation </a>
 			</p>
 		</div>
 	);
