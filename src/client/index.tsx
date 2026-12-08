@@ -143,7 +143,10 @@ function App() {
 				Launched in <a href = "https://github.com/AdaptiveIntelligenceCircle"> GitHub</a> | {""}
 				Documentation #1 <a href = "https://zenodo.org/records/24012751"> The Third Path</a> | {""}
 				Documentation #2 <a href = "https://zenodo.org/records/22851191"> AIC-Whitepaper v-1.0</a> | {""}
-				Fiscal Hosted by <a href="https://discover.theiofoundation.org/"> The IO Foundation </a>
+				Fiscal Hosted by <a href="https://discover.theiofoundation.org/"> The IO Foundation </a> | {""}
+
+				Now on <a href ="https://huggingface.co/AdaptiveIntelligenceCircle"> Hugging Face </a> | {""}
+				Powered by <a href = "https://opencollective.com/adaptive-intelligence-circle"> Open Collective </a> {""}
 			</p>
 		</div>
 	);
